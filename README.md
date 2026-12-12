@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Sunil 👋</h1>
 
-<h3 align="center">Frontend Developer • Building for the Web • Tech Enthusiast</h3>
+<h3 align="center">Frontend Developer • BCA Graduate • Tech Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF5736&center=true&vCenter=true&width=500&lines=Building+web+applications;Learning+by+building+projects;Turning+ideas+into+interfaces" alt="Typing SVG" />
@@ -11,6 +11,8 @@
 ### 🚀 About Me
 
 💻 I build responsive web projects and keep learning by shipping them.
+
+🎓 **BCA (2022–2025)** from ITM College, GIDA, Gorakhpur, Uttar Pradesh.
 
 🛠️ Actively coding with **HTML, CSS, JavaScript, TypeScript, React and C++**.
 
@@ -47,6 +49,8 @@
 ---
 
 ### ⚡ Quick Facts
+
+🎓 **Education:** BCA, ITM College, GIDA, Gorakhpur (2022–2025)
 
 💬 **Ask me about:** HTML, CSS, JavaScript, React and frontend projects
 
