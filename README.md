@@ -1,16 +1,55 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Sunil 👋</h1>
 
-<!--
-**sunilnishad99/sunilnishad99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Frontend Developer • Building for the Web • Tech Enthusiast</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF5736&center=true&vCenter=true&width=500&lines=Building+web+applications;Learning+by+building+projects;Turning+ideas+into+interfaces" alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+
+💻 I build responsive web projects and keep learning by shipping them.
+
+🛠️ Actively coding with **HTML, CSS, JavaScript, TypeScript, React and C++**.
+
+🌐 Interested in modern frontend development and clean, usable interfaces.
+
+📫 Let's connect on GitHub: **[@sunilnishad99](https://github.com/sunilnishad99)**
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,cpp,git,github,vscode" alt="Tech stack" />
+</p>
+
+---
+
+### 📌 Featured Projects
+
+- **[zypp-electric](https://github.com/sunilnishad99/zypp-electric)** — A frontend project inspired by Zypp Electric, built with React.js, JavaScript, and modern responsive UI design.
+- **[rakshasetu](https://github.com/sunilnishad99/rakshasetu)** — TypeScript project.
+- **[Task-Management-Application](https://github.com/sunilnishad99/Task-Management-Application)** — JavaScript task management app.
+- **[Music-App](https://github.com/sunilnishad99/Music-App)** — JavaScript music app.
+- **[Country-API](https://github.com/sunilnishad99/Country-API)** — JavaScript project working with country data.
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunilnishad99&theme=tokyonight" alt="GitHub streak stats" />
+</p>
+
+---
+
+### ⚡ Quick Facts
+
+💬 **Ask me about:** HTML, CSS, JavaScript, React and frontend projects
+
+📫 **How to reach me:** [@sunilnishad99](https://github.com/sunilnishad99) on GitHub
+
+⚡ **Fun fact:** I learn best by building — 50+ repositories and counting
