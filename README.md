@@ -16,7 +16,7 @@
 
 🌐 Interested in modern frontend development and clean, usable interfaces.
 
-📫 Let's connect on GitHub: **[@sunilnishad99](https://github.com/sunilnishad99)**
+📫 Let's connect: **[LinkedIn](https://www.linkedin.com/in/sunil-nishad-b24b55278/)** • **[@sunilnishad99](https://github.com/sunilnishad99)** on GitHub
 
 ---
 
@@ -50,6 +50,6 @@
 
 💬 **Ask me about:** HTML, CSS, JavaScript, React and frontend projects
 
-📫 **How to reach me:** [@sunilnishad99](https://github.com/sunilnishad99) on GitHub
+📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/sunil-nishad-b24b55278/) • [@sunilnishad99](https://github.com/sunilnishad99) on GitHub
 
 ⚡ **Fun fact:** I learn best by building — 50+ repositories and counting
