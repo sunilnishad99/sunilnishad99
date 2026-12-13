@@ -50,7 +50,16 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunilnishad99&theme=tokyonight" alt="GitHub streak stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sunilnishad99&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilnishad99&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunilnishad99&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sunilnishad99&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
 </p>
 
 ---
