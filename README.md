@@ -22,6 +22,13 @@
 
 ---
 
+### 📝 Today's Note
+
+> 🌆 Mumbai ki roshni, Gorakhpur ki mitti — safar lamba hai, par manzil IT ki hai. 💻
+> Har din kuch naya seekhna, har project ke saath khud ko behtar banana — yahi meri pehchan hai. ✨
+
+---
+
 ### 🛠️ Tech Stack & Tools
 
 <p align="left">
