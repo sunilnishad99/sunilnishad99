@@ -24,8 +24,11 @@
 
 ### 📝 Today's Note
 
-> 🌆 From Gorakhpur to Mumbai, my journey is driven by one goal — building a career in technology. 💻
-> I believe in learning every day, building consistently, and growing through every project I create. ✨
+> 💸 **Just shipped: Payment Reconciliation System** — a full-stack app that matches expected payments with actual bank credits and explains every rupee of difference.
+> Processed 5,000 orders, detected 51 payment exceptions across 11 categories, and the money bridge ties out to the bank down to the paisa. ✅
+> Built with Next.js, React, JavaScript, Tailwind CSS and PostgreSQL.
+> 🔗 Live: https://pilgrim-payment-reconciliation.vercel.app
+> 💻 Code: https://github.com/sunilnishad99/pilgrim-payment-reconciliation
 
 ---
 
@@ -38,6 +41,8 @@
 ---
 
 ### 📌 Featured Projects
+
+- **[pilgrim-payment-reconciliation](https://github.com/sunilnishad99/pilgrim-payment-reconciliation)** — Full-stack payment reconciliation system (Next.js, React, PostgreSQL) with a live dashboard, CSV import/export and secure webhook handling. [Live demo](https://pilgrim-payment-reconciliation.vercel.app)
 
 - **[zypp-electric](https://github.com/sunilnishad99/zypp-electric)** — A frontend project inspired by Zypp Electric, built with React.js, JavaScript, and modern responsive UI design.
 - **[rakshasetu](https://github.com/sunilnishad99/rakshasetu)** — TypeScript project.
