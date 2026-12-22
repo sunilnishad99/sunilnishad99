@@ -24,9 +24,9 @@
 
 ### 📝 Today's Note
 
-> ⚛️ **React Hooks: useState vs useEffect** — useState stores values that change on screen, useEffect runs side effects like API calls after render.
-> My simple rule: if it is data, use useState. If it is an action after render, use useEffect.
-> Building small projects daily with React, JavaScript and Tailwind CSS to make these concepts strong.
+> 🏆 **Achievement – Labmentix** — Successfully qualified for the Labmentix Common Aptitude Test (LCAT) with a score of **22/30 (73%)** on December 22, 2026.
+> Status: Qualified • Score: 73% • Certificate ID: LCAT-2026-D237FB
+> Excited to begin my internship journey and gain practical industry experience.
 
 ---
 
