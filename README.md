@@ -14,7 +14,7 @@
 
 🎓 **BCA (2022–2025)** from ITM College, GIDA, Gorakhpur, Uttar Pradesh.
 
-🛠️ Actively coding with **HTML, CSS, JavaScript, TypeScript, React and C++**.
+🛠️ Actively coding with **HTML, CSS, JavaScript, React, Tailwind CSS, C and C++**.
 
 🌐 Interested in modern frontend development and clean, usable interfaces.
 
@@ -24,11 +24,9 @@
 
 ### 📝 Today's Note
 
-> 💸 **Just shipped: Payment Reconciliation System** — a full-stack app that matches expected payments with actual bank credits and explains every rupee of difference.
-> Processed 5,000 orders, detected 51 payment exceptions across 11 categories, and the money bridge ties out to the bank down to the paisa. ✅
-> Built with Next.js, React, JavaScript, Tailwind CSS and PostgreSQL.
-> 🔗 Live: https://pilgrim-payment-reconciliation.vercel.app
-> 💻 Code: https://github.com/sunilnishad99/pilgrim-payment-reconciliation
+> ⚛️ **React Hooks: useState vs useEffect** — useState stores values that change on screen, useEffect runs side effects like API calls after render.
+> My simple rule: if it is data, use useState. If it is an action after render, use useEffect.
+> Building small projects daily with React, JavaScript and Tailwind CSS to make these concepts strong.
 
 ---
 
