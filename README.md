@@ -24,16 +24,16 @@
 
 ### 📝 Today's Note
 
-> 🏆 **Achievement – Labmentix** — Successfully qualified for the Labmentix Common Aptitude Test (LCAT) with a score of **22/30 (73%)** on December 22, 2026.
-> Status: Qualified • Score: 73% • Certificate ID: LCAT-2026-D237FB
-> Excited to begin my internship journey and gain practical industry experience.
+> 🧭 **Planning before code — December 23, 2026**
+> Before building a new website, I first plan the pages, user flow, reusable components and mobile layout. A clear plan saves rework and keeps the interface consistent.
+> Today's focus: plan first, build in small steps, and test on mobile early.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,cpp,git,github,vscode" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,c,cpp,git,github,vscode" alt="Tech stack" />
 </p>
 
 ---
@@ -43,7 +43,7 @@
 - **[pilgrim-payment-reconciliation](https://github.com/sunilnishad99/pilgrim-payment-reconciliation)** — Full-stack payment reconciliation system (Next.js, React, PostgreSQL) with a live dashboard, CSV import/export and secure webhook handling. [Live demo](https://pilgrim-payment-reconciliation.vercel.app)
 
 - **[zypp-electric](https://github.com/sunilnishad99/zypp-electric)** — A frontend project inspired by Zypp Electric, built with React.js, JavaScript, and modern responsive UI design.
-- **[rakshasetu](https://github.com/sunilnishad99/rakshasetu)** — TypeScript project.
+- **[rakshasetu](https://github.com/sunilnishad99/rakshasetu)** — A web project from my GitHub portfolio.
 - **[Task-Management-Application](https://github.com/sunilnishad99/Task-Management-Application)** — JavaScript task management app.
 - **[Music-App](https://github.com/sunilnishad99/Music-App)** — JavaScript music app.
 - **[Country-API](https://github.com/sunilnishad99/Country-API)** — JavaScript project working with country data.
