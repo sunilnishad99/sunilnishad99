@@ -24,9 +24,9 @@
 
 ### 📝 Today's Note
 
-> 🧭 **Planning before code — December 23, 2026**
-> Before building a new website, I first plan the pages, user flow, reusable components and mobile layout. A clear plan saves rework and keeps the interface consistent.
-> Today's focus: plan first, build in small steps, and test on mobile early.
+> 🧩 **JavaScript Object methods — December 24, 2026**
+> Today I revised four Object methods I use while building frontend features: `Object.keys()` for property names, `Object.values()` for values, `Object.entries()` for key-value pairs, and `Object.assign()` to copy or merge objects without changing the original.
+> Today's focus: use the right method for the data shape instead of writing extra loops.
 
 ---
 
