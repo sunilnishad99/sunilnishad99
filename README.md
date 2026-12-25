@@ -24,9 +24,9 @@
 
 ### 📝 Today's Note
 
-> 🧩 **JavaScript Object methods — December 24, 2026**
-> Today I revised four Object methods I use while building frontend features: `Object.keys()` for property names, `Object.values()` for values, `Object.entries()` for key-value pairs, and `Object.assign()` to copy or merge objects without changing the original.
-> Today's focus: use the right method for the data shape instead of writing extra loops.
+> 🧩 **Small components, daily practice — December 25, 2026**
+> Today I am practising a small character counter with a copy button in plain JavaScript: live counting, a warning colour after the limit, and one-click copy with feedback.
+> Today's focus: small, finished components build stronger frontend basics than big unfinished projects.
 
 ---
 
