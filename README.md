@@ -24,8 +24,8 @@
 
 ### 📝 Today's Note
 
-> 🧩 **Small components, daily practice — December 25, 2026**
-> Today I am practising a small character counter with a copy button in plain JavaScript: live counting, a warning colour after the limit, and one-click copy with feedback.
+> 🧩 **Tabs component practice — December 26, 2026**
+> Today I am practising a tabs component in plain JavaScript: three tabs, click one and only its content shows, with the active tab highlighted.
 > Today's focus: small, finished components build stronger frontend basics than big unfinished projects.
 
 ---
