@@ -1,78 +1,82 @@
-<h1 align="center">Hi, I'm Sunil 👋</h1>
+<h1 align="center">Hi, I'm Sunil Nishad</h1>
 
-<h3 align="center">Frontend Developer • BCA Graduate • Tech Enthusiast</h3>
+<h3 align="center">Frontend Developer | React · JavaScript · HTML · CSS · Tailwind CSS</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF5736&center=true&vCenter=true&width=500&lines=Building+web+applications;Learning+by+building+projects;Turning+ideas+into+interfaces" alt="Typing SVG" />
+  <a href="https://www.linkedin.com/in/sunil-nishad-b24b55278/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/sunilnishad99"><img src="https://img.shields.io/badge/GitHub-sunilnishad99-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
 
-### 🚀 About Me
+## About Me
 
-💻 I build responsive web projects and keep learning by shipping them.
+I am a frontend developer based in **Thane, Maharashtra, India**, focused on building clean, responsive, and user-friendly web experiences. I learn best by building real projects, shipping them, and improving them step by step.
 
-🎓 **BCA (2022–2025)** from ITM College, GIDA, Gorakhpur, Uttar Pradesh.
-
-🛠️ Actively coding with **HTML, CSS, JavaScript, React, Tailwind CSS, C and C++**.
-
-🌐 Interested in modern frontend development and clean, usable interfaces.
-
-📫 Let's connect: **[LinkedIn](https://www.linkedin.com/in/sunil-nishad-b24b55278/)** • **[@sunilnishad99](https://github.com/sunilnishad99)** on GitHub
+- **Education:** BCA (2022–2025), ITM College, Gorakhpur
+- **Focus:** Responsive interfaces, reusable components, and practical JavaScript
+- **Currently building:** Frontend projects and small, polished UI components through regular practice
+- **Currently learning:** Deeper React patterns and stronger frontend fundamentals
 
 ---
 
-### 📝 Today's Note
-
-> 🧩 **Tabs component practice — December 26, 2026**
-> Today I am practising a tabs component in plain JavaScript: three tabs, click one and only its content shows, with the active tab highlighted.
-> Today's focus: small, finished components build stronger frontend basics than big unfinished projects.
-
----
-
-### 🛠️ Tech Stack & Tools
+## Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,c,cpp,git,github,vscode" alt="Tech stack" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 </p>
 
 ---
 
-### 📌 Featured Projects
+## Featured Projects
 
-- **[pilgrim-payment-reconciliation](https://github.com/sunilnishad99/pilgrim-payment-reconciliation)** — Full-stack payment reconciliation system (Next.js, React, PostgreSQL) with a live dashboard, CSV import/export and secure webhook handling. [Live demo](https://pilgrim-payment-reconciliation.vercel.app)
+### Payment Reconciliation
+A live web application for payment reconciliation, built to make reviewing and matching payment records clearer and more organized.
 
-- **[zypp-electric](https://github.com/sunilnishad99/zypp-electric)** — A frontend project inspired by Zypp Electric, built with React.js, JavaScript, and modern responsive UI design.
-- **[rakshasetu](https://github.com/sunilnishad99/rakshasetu)** — A web project from my GitHub portfolio.
-- **[Task-Management-Application](https://github.com/sunilnishad99/Task-Management-Application)** — JavaScript task management app.
-- **[Music-App](https://github.com/sunilnishad99/Music-App)** — JavaScript music app.
-- **[Country-API](https://github.com/sunilnishad99/Country-API)** — JavaScript project working with country data.
+- **Live:** https://pilgrim-payment-reconciliation.vercel.app
+- **Repository:** https://github.com/sunilnishad99/pilgrim-payment-reconciliation
 
----
+### GhoomoIndia24x7
+A travel website presenting India-focused travel content in a clean, accessible web experience.
 
-### 📊 GitHub Stats
+- **Live:** https://ghoomoindia24x7.vercel.app
+- **Repository:** https://github.com/sunilnishad99/GhoomoIndia24x7
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sunilnishad99&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilnishad99&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+### Frontend Practice Components
+A collection of focused practice projects that strengthen core frontend skills, including:
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunilnishad99&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sunilnishad99&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
-</p>
+- [React Frontend Practice](https://github.com/sunilnishad99/react-frontend-practice)
+- [Tabs](https://github.com/sunilnishad99/Tabs)
+- [Character Counter](https://github.com/sunilnishad99/character-counter)
+- [Form Validation](https://github.com/sunilnishad99/Form-Validation)
+- [Search Filter](https://github.com/sunilnishad99/Search-filter)
+- [Mini Quiz](https://github.com/sunilnishad99/mini-quiz)
+- [Image Slider](https://github.com/sunilnishad99/image-slider)
 
 ---
 
-### ⚡ Quick Facts
+## GitHub Stats
 
-🎓 **Education:** BCA, ITM College, GIDA, Gorakhpur (2022–2025)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sunilnishad99&show_icons=true&theme=tokyonight" alt="Sunil Nishad's GitHub stats" />
+</p>
 
-💬 **Ask me about:** HTML, CSS, JavaScript, React and frontend projects
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilnishad99&layout=compact&theme=tokyonight" alt="Top languages" />
+</p>
 
-📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/sunil-nishad-b24b55278/) • [@sunilnishad99](https://github.com/sunilnishad99) on GitHub
+---
 
-⚡ **Fun fact:** I learn best by building — 50+ repositories and counting
+## Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/sunil-nishad-b24b55278/
+- **GitHub:** https://github.com/sunilnishad99
+- **Location:** Thane, Maharashtra, India
+
+Thanks for visiting my profile. Feel free to explore my projects and connect with me on LinkedIn.
