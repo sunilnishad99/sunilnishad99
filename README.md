@@ -26,6 +26,10 @@ Namaste! I am a frontend developer based in **Thane, Maharashtra, India**, who e
 - **Currently learning:** Deeper React patterns and stronger frontend fundamentals
 - **A little about me:** Faith and discipline keep me consistent; curiosity keeps me coding.
 
+### AI in My Workflow
+
+I actively use AI tools like ChatGPT and Claude in my workflow — for planning, debugging, documentation, and learning faster. AI helps me ship cleaner code in less time.
+
 ---
 
 ## My Learning Journey
