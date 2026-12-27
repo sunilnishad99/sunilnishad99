@@ -45,12 +45,11 @@ A live web application for payment reconciliation, built to make reviewing and m
 ### Frontend Practice
 Focused practice projects that strengthen my core frontend skills:
 
-- [JS Projects](https://github.com/sunilnishad99/JS-Projects) — JavaScript practice projects
-- [React Practice](https://github.com/sunilnishad99/Sunil-react-practice) — React component practice
-- [Todo React App](https://github.com/sunilnishad99/todo-react-app) — task management built with React
-- [Calculator](https://github.com/sunilnishad99/Calculator) — a JavaScript calculator
-- [Counter App](https://github.com/sunilnishad99/Counter-app) — an interactive counter
-- [Password Generator](https://github.com/sunilnishad99/Password-Generator) — a password generator built with JavaScript
+- [Color Changer](https://github.com/sunilnishad99/color-changer) — an interactive color-changing UI
+- [Expense Tracker](https://github.com/sunilnishad99/Expense-tracker) — tracking expenses in the browser
+- [Country API](https://github.com/sunilnishad99/Country-API) — exploring country data from an API
+- [Task Management Application](https://github.com/sunilnishad99/Task-Management-Application) — managing tasks in a web app
+- [Registration Form](https://github.com/sunilnishad99/Registration-form) — a registration form interface
 
 ---
 
