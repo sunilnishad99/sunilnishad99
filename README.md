@@ -74,11 +74,7 @@ Focused practice projects that strengthen my core frontend skills:
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sunilnishad99&show_icons=true&theme=tokyonight" alt="Sunil Nishad's GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilnishad99&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=sunilnishad99&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 <p align="center">
