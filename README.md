@@ -73,8 +73,9 @@ A frontend project inspired by Zypp Electric: a responsive EV fleet dashboard wi
 - **Repository:** https://github.com/sunilnishad99/zypp-electric
 
 ### SprintDesk — Sprint Management Dashboard
-A sprint management dashboard with a Kanban board, task and sprint tracking, charts, and dark mode. Built with React and Tailwind CSS. No public live link yet — run it locally from the repository.
+A sprint management dashboard with a Kanban board, task and sprint tracking, charts, and dark mode. Built with React and Tailwind CSS.
 
+- **Live:** https://sprintdesk-frontend.vercel.app
 - **Repository:** https://github.com/sunilnishad99/sprintdesk-frontend
 
 ### RouteWatch — Traffic Alert App
@@ -92,7 +93,12 @@ Focused practice projects that strengthen my core frontend skills:
 
 ---
 
-## GitHub Activity
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sunilnishad99&theme=tokyonight" alt="Sunil Nishad's GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sunilnishad99&theme=tokyonight" alt="Top languages by repository" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sunilnishad99&theme=tokyonight&hide_border=true" alt="Contribution streak" />
