@@ -42,15 +42,15 @@ A live web application for payment reconciliation, built to make reviewing and m
 - **Live:** https://pilgrim-payment-reconciliation.vercel.app
 - **Repository:** https://github.com/sunilnishad99/pilgrim-payment-reconciliation
 
-### Frontend Practice Components
-A collection of focused practice projects that strengthen core frontend skills, including:
+### Frontend Practice
+Focused practice projects that strengthen my core frontend skills:
 
-- [Tabs](https://github.com/sunilnishad99/Tabs)
-- [Character Counter](https://github.com/sunilnishad99/character-counter)
-- [Form Validation](https://github.com/sunilnishad99/Form-Validation)
-- [Search Filter](https://github.com/sunilnishad99/Search-filter)
-- [Mini Quiz](https://github.com/sunilnishad99/mini-quiz)
-- [Image Slider](https://github.com/sunilnishad99/image-slider)
+- [JS Projects](https://github.com/sunilnishad99/JS-Projects) — JavaScript practice projects
+- [React Practice](https://github.com/sunilnishad99/Sunil-react-practice) — React component practice
+- [Todo React App](https://github.com/sunilnishad99/todo-react-app) — task management built with React
+- [Calculator](https://github.com/sunilnishad99/Calculator) — a JavaScript calculator
+- [Counter App](https://github.com/sunilnishad99/Counter-app) — an interactive counter
+- [Password Generator](https://github.com/sunilnishad99/Password-Generator) — a password generator built with JavaScript
 
 ---
 
