@@ -42,16 +42,9 @@ A live web application for payment reconciliation, built to make reviewing and m
 - **Live:** https://pilgrim-payment-reconciliation.vercel.app
 - **Repository:** https://github.com/sunilnishad99/pilgrim-payment-reconciliation
 
-### GhoomoIndia24x7
-A travel website presenting India-focused travel content in a clean, accessible web experience.
-
-- **Live:** https://ghoomoindia24x7.vercel.app
-- **Repository:** https://github.com/sunilnishad99/GhoomoIndia24x7
-
 ### Frontend Practice Components
 A collection of focused practice projects that strengthen core frontend skills, including:
 
-- [React Frontend Practice](https://github.com/sunilnishad99/react-frontend-practice)
 - [Tabs](https://github.com/sunilnishad99/Tabs)
 - [Character Counter](https://github.com/sunilnishad99/character-counter)
 - [Form Validation](https://github.com/sunilnishad99/Form-Validation)
