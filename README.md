@@ -1,22 +1,40 @@
-<h1 align="center">Hi, I'm Sunil Nishad</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Sunil%20Nishad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20from%20India&descAlignY=58&descSize=16" alt="Sunil Nishad — Frontend Developer" />
+</p>
 
-<h3 align="center">Frontend Developer | React · JavaScript · HTML · CSS · Tailwind CSS</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C5364&center=true&vCenter=true&width=640&lines=Namaste%2C+I%27m+Sunil+Nishad;Frontend+Developer;React+%7C+JavaScript+%7C+Tailwind+CSS;I+build+clean%2C+responsive+web+experiences;Learning+a+little+every+day" alt="Typing introduction" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sunil-nishad-b24b55278/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/sunilnishad99"><img src="https://img.shields.io/badge/GitHub-sunilnishad99-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sunilnishad99&style=for-the-badge&color=2C5364" alt="Profile views" />
 </p>
+
+> *"Consistency beats intensity — small progress every day builds something big."*
 
 ---
 
 ## About Me
 
-I am a frontend developer based in **Thane, Maharashtra, India**, focused on building clean, responsive, and user-friendly web experiences. I learn best by building real projects, shipping them, and improving them step by step.
+Namaste! I am a frontend developer based in **Thane, Maharashtra, India**, who enjoys turning ideas into clean, responsive, and user-friendly web experiences. I learn best by building real projects, shipping them, and improving them step by step — with patience, discipline, and gratitude for every small win along the way.
 
 - **Education:** BCA (2022–2025), ITM College, Gorakhpur
 - **Focus:** Responsive interfaces, reusable components, and practical JavaScript
 - **Currently building:** Frontend projects and small, polished UI components through regular practice
 - **Currently learning:** Deeper React patterns and stronger frontend fundamentals
+- **A little about me:** Faith and discipline keep me consistent; curiosity keeps me coding.
+
+---
+
+## My Learning Journey
+
+- **Started with the basics** — HTML and CSS, one page at a time
+- **Made pages interactive** — JavaScript projects and daily practice components
+- **Moved to components** — learning React and Tailwind CSS by building, not just watching
+- **Shipping real work** — live projects like Payment Reconciliation
+- **Next step** — growing into a dependable frontend developer, one commit at a time
 
 ---
 
@@ -53,7 +71,7 @@ Focused practice projects that strengthen my core frontend skills:
 
 ---
 
-## GitHub Stats
+## GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sunilnishad99&show_icons=true&theme=tokyonight" alt="Sunil Nishad's GitHub stats" />
@@ -61,6 +79,10 @@ Focused practice projects that strengthen my core frontend skills:
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilnishad99&layout=compact&theme=tokyonight" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sunilnishad99&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
 </p>
 
 ---
@@ -71,4 +93,8 @@ Focused practice projects that strengthen my core frontend skills:
 - **GitHub:** https://github.com/sunilnishad99
 - **Location:** Thane, Maharashtra, India
 
-Thanks for visiting my profile. Feel free to explore my projects and connect with me on LinkedIn.
+Thanks for stopping by. Feel free to explore my projects, and let's connect on LinkedIn — I am always happy to learn from fellow developers.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" alt="Footer wave" />
+</p>
