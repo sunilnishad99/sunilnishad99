@@ -33,7 +33,7 @@ Namaste! I am a frontend developer based in **Thane, Maharashtra, India**, who e
 - **Started with the basics** — HTML and CSS, one page at a time
 - **Made pages interactive** — JavaScript projects and daily practice components
 - **Moved to components** — learning React and Tailwind CSS by building, not just watching
-- **Shipping real work** — live projects like Payment Reconciliation
+- **Shipping real work** — live projects like Payment Reconciliation and RakshaSetu
 - **Next step** — growing into a dependable frontend developer, one commit at a time
 
 ---
@@ -54,11 +54,34 @@ Namaste! I am a frontend developer based in **Thane, Maharashtra, India**, who e
 
 ## Featured Projects
 
+### RakshaSetu — Multi-Hazard Early Warning System
+A responsive, mobile-first disaster early-warning web app concept covering flood, landslide, earthquake, fire, and storm alerts, with a map view, nearest shelters, severity levels, dark/light mode, and a login/profile flow. Built with React and Vite; hazard data is sample data for the demo.
+
+- **Live:** https://rakshasetu-flame.vercel.app
+- **Repository:** https://github.com/sunilnishad99/rakshasetu
+
 ### Payment Reconciliation
 A live web application for payment reconciliation, built to make reviewing and matching payment records clearer and more organized.
 
 - **Live:** https://pilgrim-payment-reconciliation.vercel.app
 - **Repository:** https://github.com/sunilnishad99/pilgrim-payment-reconciliation
+
+### Zypp Electric — EV Fleet Dashboard
+A frontend project inspired by Zypp Electric: a responsive EV fleet dashboard with charts, fleet overview, and component-based React UI.
+
+- **Live:** https://zypp-electric.vercel.app
+- **Repository:** https://github.com/sunilnishad99/zypp-electric
+
+### SprintDesk — Sprint Management Dashboard
+A sprint management dashboard with a Kanban board, task and sprint tracking, charts, and dark mode. Built with React and Tailwind CSS. No public live link yet — run it locally from the repository.
+
+- **Repository:** https://github.com/sunilnishad99/sprintdesk-frontend
+
+### RouteWatch — Traffic Alert App
+Search a route and see congestion level, estimated delay, road closures, and a suggested alternate route. Built with React, Vite, and Tailwind CSS; traffic data is sample data for the demo.
+
+- **Live:** https://traffic-alert-app.vercel.app
+- **Repository:** https://github.com/sunilnishad99/traffic-alert-app
 
 ### Frontend Practice
 Focused practice projects that strengthen my core frontend skills:
@@ -66,8 +89,6 @@ Focused practice projects that strengthen my core frontend skills:
 - [Color Changer](https://github.com/sunilnishad99/color-changer) — an interactive color-changing UI
 - [Expense Tracker](https://github.com/sunilnishad99/Expense-tracker) — tracking expenses in the browser
 - [Country API](https://github.com/sunilnishad99/Country-API) — exploring country data from an API
-- [Task Management Application](https://github.com/sunilnishad99/Task-Management-Application) — managing tasks in a web app
-- [Registration Form](https://github.com/sunilnishad99/Registration-form) — a registration form interface
 
 ---
 
