@@ -114,6 +114,18 @@ Focused practice projects that strengthen my core frontend skills:
 
 ---
 
+## Today's Note — December 29, 2026
+
+**JavaScript: `==` vs `===`**
+
+- `==` (loose equality) compares value only and converts the type automatically — `5 == "5"` is `true`.
+- `===` (strict equality) compares both value and type, with no conversion — `5 === "5"` is `false`.
+- My rule: always prefer `===` for predictable, bug-free code.
+
+Small concepts, practised daily, build strong frontend fundamentals.
+
+---
+
 ## Connect With Me
 
 - **LinkedIn:** https://www.linkedin.com/in/sunil-nishad-b24b55278/
