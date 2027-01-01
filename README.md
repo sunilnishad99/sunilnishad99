@@ -114,15 +114,15 @@ Focused practice projects that strengthen my core frontend skills:
 
 ---
 
-## Today's Note — December 29, 2026
+## Today's Note — January 1, 2027
 
-**JavaScript: `==` vs `===`**
+**Git habit for the new year: small, clear commits**
 
-- `==` (loose equality) compares value only and converts the type automatically — `5 == "5"` is `true`.
-- `===` (strict equality) compares both value and type, with no conversion — `5 === "5"` is `false`.
-- My rule: always prefer `===` for predictable, bug-free code.
+- One commit, one clear purpose — it makes my history easy to read and review.
+- A short message like `feat: add tabs component` says what changed, not just that something changed.
+- Small commits also make it safer to find and fix a mistake later.
 
-Small concepts, practised daily, build strong frontend fundamentals.
+Starting 2027 the same way I want to keep going: small steps, practised daily, with a clear record of the work.
 
 ---
 
